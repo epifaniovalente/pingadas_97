@@ -6,7 +6,7 @@ export const Footer =()=>{
             <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
               <div>
                 <p className="font-display text-2xl font-black uppercase">
-                  Epifânio <span className="text-[#FF3D00]">Valente</span>
+                  Epifânio <span className="text-[#FF3D00]">Fernando</span>
                 </p>
                 <p className="mt-2 max-w-xs text-sm text-[#0D0D0D]/60">
                   Jovem, Informático, Programador.

@@ -1,20 +1,19 @@
-import { HeroSection } from "./components/HeroSection/HeroSection";
-import { OqueFaco } from "./components/OqueFaco/OqueFaco";
-import { ProjectSection } from "./components/ProjectSection/ProjectSection";
-import { SobreMim } from "./components/AboutMe/SobreMim";
-import { Ferramentas } from "./components/Ferramentas/Ferramentas";
-import { ServicosSection } from "./components/Servicos/ServicosSection";
-import { BlogSection } from "./components/Blog/BlogSection";
-import { Formulario } from "./Form/Formulario";
-import { Footer } from "./Footer/Footer";
-
+import { HeroSection } from './components/HeroSection/HeroSection';
+import { OqueFaco } from './components/OqueFaco/OqueFaco';
+import { ProjectSection } from './components/ProjectSection/ProjectSection';
+import { SobreMim } from './components/AboutMe/SobreMim';
+import { Ferramentas } from './components/Ferramentas/Ferramentas';
+import { ServicosSection } from './components/Servicos/ServicosSection';
+import { BlogSection } from './components/Blog/BlogSection';
+import { Formulario } from './Form/Formulario';
+import { Footer } from './Footer/Footer';
+import { LimitError } from './components/limitError/LimitError';
 
 /* ------------------------------------------------------------------ */
 /*  MAIN COMPONENT                                                     */
 /* ------------------------------------------------------------------ */
 
 export default function AppPortfolio() {
-  
   return (
     <main className="min-h-screen w-full bg-white text-[#0D0D0D] antialiased">
       <style>{`
@@ -29,46 +28,48 @@ export default function AppPortfolio() {
         {/* ============================================================ */}
         {/* HERO SECTION                                                 */}
         {/* ============================================================ */}
-        <HeroSection/>
+        <LimitError>
+          <HeroSection />
+        </LimitError>
         {/* ============================================================ */}
         {/* O QUE FAÇO SECTION                                            */}
         {/* ============================================================ */}
-        <OqueFaco/>
+        <OqueFaco />
         {/* ============================================================ */}
         {/* PROJETOS &mdash; bento                                        */}
         {/* ============================================================ */}
-        <ProjectSection/>
+        <ProjectSection />
         {/* ============================================================ */}
         {/* SOBRE MIM                                                     */}
         {/* ============================================================ */}
         <SobreMim />
+        
         {/* ============================================================ */}
         {/* FERRAMENTAS                                                   */}
         {/* ============================================================ */}
-        <Ferramentas/>
+        <Ferramentas />
         {/* ============================================================ */}
         {/* SERVI&Ccedil;OS                                               */}
         {/* ============================================================ */}
-        <ServicosSection/>
+        <ServicosSection />
 
         {/* ============================================================ */}
         {/* BLOG                                                          */}
         {/* ============================================================ */}
-        <BlogSection/>
+        <BlogSection />
         {/* ============================================================ */}
         {/* CTA + FORMULARIO DE CONTATO                            */}
         {/* ============================================================ */}
-        <Formulario/>
+        <Formulario />
         {/* ============================================================ */}
         {/* FOOTER                                                        */}
         {/* ============================================================ */}
-        <Footer/>
+        <Footer />
       </main>
 
       {/* ============================================================ */}
       {/*  NAVBAR FLUTAUANTE                                           */}
       {/* ============================================================ */}
-      
     </main>
   );
 }

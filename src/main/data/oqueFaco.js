@@ -1,16 +1,16 @@
 export const oqueFaco = [
   {
-    n: '00',
+    n: '2.1',
     title: 'Websites',
     desc: 'Criação de websites modernos, responsivos, e adaptados às necessidades de pessoas, marcas e empresas.',
   },
   {
-    n: '01',
+    n: '2.2',
     title: 'Aplicações Web ',
     desc: 'Desenvolvimento de sistemas web com interfaces funcionais, organização de dados e integração com APIs.',
   },
   {
-    n: '02',
+    n: '2.3',
     title: 'Soluções Digitais',
     desc: 'Transformação de necessidades reais em soluções tecnológicas simples, eficientes e fáceis de utilizar.',
   },

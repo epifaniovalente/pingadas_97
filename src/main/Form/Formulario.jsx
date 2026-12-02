@@ -9,10 +9,6 @@ import { FaX } from 'react-icons/fa6';
 import { BiCloudRain } from 'react-icons/bi';
 
 export const Formulario = () => {
-  const [enviado, setEnviado] = useState(null);
-  const [email, setEmail] = useState('');
-  const [nome, setNome] = useState('');
-  const [message, setMessage] = useState('');
   const [infoGlobal, setInfoGlobal] = useState(null);
   const [fieldErros, setFieldError] = useState({});
 
@@ -76,11 +72,9 @@ export const Formulario = () => {
             </p>
             <div className="my-8 flex flex-wrap gap-2">
               <span className="border-2 border-white/40 px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wide text-white">
-                Resposta em 48h
+                Resposta rápida pelo endereço.
               </span>
-              <span className="border-2 border-white/40 px-3 py-1.5 font-mono text-xs font-bold uppercase tracking-wide text-white">
-                Sem compromisso
-              </span>
+              
             </div>
             <SocialMedia />
           </article>
@@ -153,7 +147,7 @@ export const Formulario = () => {
                     type="email"
                     {...register('email')}
                     disabled={isSubmitting}
-                    placeholder="voce@email.com"
+                    placeholder="seuendereco@email.com"
                     className="w-full border-2 border-[#0D0D0D] bg-white px-4 py-3 text-sm outline-none placeholder:text-[#0D0D0D]/30 focus-visible:border-[#FF3D00]"
                   />
                 </article>
@@ -170,7 +164,7 @@ export const Formulario = () => {
                     {...register('message')}
                     disabled={isSubmitting}
                     rows={5}
-                    placeholder="Conte um pouco sobre o projeto"
+                    placeholder="Conte um pouco sobre o projeto, ou seu feedback"
                     className="w-full flex-1 resize-none border-2 border-[#0D0D0D] bg-white px-4 py-3 text-sm outline-none placeholder:text-[#0D0D0D]/30 focus-visible:border-[#FF3D00]"
                   />
                 </div>
